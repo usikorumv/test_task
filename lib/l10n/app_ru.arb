@@ -1,0 +1,16 @@
+{
+  "@@locale": "ru",
+  "appTitle": "Новости",
+  "searchHint": "Поиск",
+  "genericError": "Что-то пошло не так",
+  "offlineError": "Отсутствует интернет",
+  "noFavorites": "Нет избранных новостей",
+  "nothingFound": "Ничего не найдено",
+  "categoryHealth": "Здоровье",
+  "categoryBusiness": "Бизнес",
+  "categoryEntertainment": "Развлечения",
+  "categoryGeneral": "Общее",
+  "categoryScience": "Наука",
+  "categorySports": "Спорт",
+  "categoryTechnology": "Технологии"
+}

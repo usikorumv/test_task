@@ -1,0 +1,16 @@
+{
+  "@@locale": "en",
+  "appTitle": "News App",
+  "searchHint": "Search",
+  "genericError": "Something went wrong",
+  "offlineError": "No internet connection",
+  "noFavorites": "No favorite news",
+  "nothingFound": "Nothing found",
+  "categoryHealth": "Health",
+  "categoryBusiness": "Business",
+  "categoryEntertainment": "Entertainment",
+  "categoryGeneral": "General",
+  "categoryScience": "Science",
+  "categorySports": "Sports",
+  "categoryTechnology": "Technology"
+}
